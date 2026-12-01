@@ -158,4 +158,4 @@ Nos hosts Desktop e Android, sprites animados mantêm o último quadro decodific
 
 ## Licença
 
-Este repositório não contém um arquivo de licença. As condições de uso e redistribuição precisam ser definidas pelos responsáveis pelo projeto.
+Este projeto está licenciado sob a [Licença MIT](LICENSE).
